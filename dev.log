@@ -1,0 +1,26 @@
+▲ Next.js 16.5.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.29.176:3000
+- Environments: .env
+✓ Ready in 848ms
+✓ Running next.config.ts took 77ms
+
+✓ Generated AGENTS.md for AI agents. Set `agentRules: false` in next.config to disable.
+✓ Generated upgrade instructions in AGENTS.md. Set `experimental.agentUpgrade: false` in next.config to disable.
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: "\\\\?\\C:\\Users\\harsh\\Desktop\\harsh-portfolio-source\\node_modules\\ts-api-utils").
+○ Compiling / ...
+ GET / 200 in 1185ms (next.js: 444ms, application-code: 741ms)
+⚠ Blocked cross-origin request to Next.js dev resource /_next/hmr from "192.168.29.176".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['192.168.29.176'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET / 200 in 254ms (next.js: 9ms, application-code: 245ms)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+ GET /api/github 200 in 1992ms (next.js: 139ms, application-code: 1853ms)
